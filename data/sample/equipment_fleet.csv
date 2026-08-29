@@ -1,0 +1,13 @@
+id,name,equipment_type,status,utilization_pct,hours_today,fuel_level_pct,last_maintenance_date
+1,CAT 390F Excavator-1,Excavator,active,88.5,14.2,76.0,2026-07-10
+2,Komatsu PC800 Excavator-2,Excavator,active,92.0,15.5,82.0,2026-07-25
+3,Hitachi EX1200 Excavator-3,Excavator,maintenance,35.0,3.5,45.0,2026-08-20
+4,Volvo EC950 Excavator-4,Excavator,active,84.0,13.0,68.0,2026-08-05
+5,BelAZ 7555 Dumper-1,Dumper,active,91.0,16.0,89.0,2026-07-18
+6,CAT 777G Dumper-2,Dumper,active,87.5,14.5,72.0,2026-08-02
+7,Komatsu HD785 Dumper-3,Dumper,idle,15.0,2.0,95.0,2026-06-30
+8,Hitachi EH1100 Dumper-4,Dumper,active,80.0,12.8,64.0,2026-08-12
+9,Atlas Copco D65 Drill-1,Drill,active,94.0,17.0,80.0,2026-08-01
+10,Sandvik DR460i Drill-2,Drill,active,86.0,13.5,70.0,2026-07-28
+11,CAT D10T2 Bulldozer-1,Bulldozer,active,82.0,13.0,75.0,2026-08-15
+12,Komatsu D375A Bulldozer-2,Bulldozer,maintenance,40.0,4.0,50.0,2026-08-22

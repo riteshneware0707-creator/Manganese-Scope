@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mn-amber: #f59e0b;
+  --color-mn-emerald: #10b981;
+  --color-mn-red: #ef4444;
+  --color-mn-blue: #3b82f6;
+  --color-mn-slate-900: #0f172a;
+  --color-mn-slate-800: #1e293b;
+  --color-mn-slate-700: #334155;
+  --color-mn-slate-600: #475569;
+  --color-mn-slate-400: #94a3b8;
+  --color-mn-slate-300: #cbd5e1;
+  --color-mn-slate-100: #f1f5f9;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-mn-slate-900);
+  color: var(--color-mn-slate-100);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--color-mn-slate-800); }
+::-webkit-scrollbar-thumb { background: var(--color-mn-slate-600); border-radius: 3px; }
+
+/* Leaflet fixes for dark theme */
+.leaflet-container { background: #1a1a2e; }
+.leaflet-popup-content-wrapper { background: var(--color-mn-slate-800); color: var(--color-mn-slate-100); border-radius: 12px; }
+.leaflet-popup-tip { background: var(--color-mn-slate-800); }

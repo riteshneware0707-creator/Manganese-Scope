@@ -1,0 +1,1160 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.43,
+          21.61
+        ]
+      },
+      "properties": {
+        "id": 1,
+        "name": "Joda East",
+        "mn_probability": 0.94,
+        "estimated_tonnage_mt": 42.5,
+        "confidence": 0.96,
+        "geology_type": "manganiferous",
+        "area_sq_km": 12.72,
+        "elevation_m": 580.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.39,
+          21.65
+        ]
+      },
+      "properties": {
+        "id": 2,
+        "name": "Barbil Central",
+        "mn_probability": 0.91,
+        "estimated_tonnage_mt": 38.0,
+        "confidence": 0.94,
+        "geology_type": "gondite",
+        "area_sq_km": 12.48,
+        "elevation_m": 520.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.32,
+          21.54
+        ]
+      },
+      "properties": {
+        "id": 3,
+        "name": "Koira North",
+        "mn_probability": 0.88,
+        "estimated_tonnage_mt": 29.5,
+        "confidence": 0.91,
+        "geology_type": "manganiferous",
+        "area_sq_km": 10.13,
+        "elevation_m": 610.0,
+        "rock_type": "sedimentary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.35,
+          21.48
+        ]
+      },
+      "properties": {
+        "id": 4,
+        "name": "Gurundia Ridge",
+        "mn_probability": 0.76,
+        "estimated_tonnage_mt": 18.2,
+        "confidence": 0.85,
+        "geology_type": "laterite",
+        "area_sq_km": 6.54,
+        "elevation_m": 640.0,
+        "rock_type": "sedimentary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.46,
+          21.57
+        ]
+      },
+      "properties": {
+        "id": 5,
+        "name": "Bamebari Main",
+        "mn_probability": 0.89,
+        "estimated_tonnage_mt": 31.4,
+        "confidence": 0.92,
+        "geology_type": "gondite",
+        "area_sq_km": 10.61,
+        "elevation_m": 550.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.42,
+          21.67
+        ]
+      },
+      "properties": {
+        "id": 6,
+        "name": "Jajang Extension",
+        "mn_probability": 0.82,
+        "estimated_tonnage_mt": 22.0,
+        "confidence": 0.88,
+        "geology_type": "iron_formation",
+        "area_sq_km": 7.81,
+        "elevation_m": 490.0,
+        "rock_type": "sedimentary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.52,
+          21.45
+        ]
+      },
+      "properties": {
+        "id": 7,
+        "name": "Romapahari Sector",
+        "mn_probability": 0.68,
+        "estimated_tonnage_mt": 12.5,
+        "confidence": 0.79,
+        "geology_type": "khondalite",
+        "area_sq_km": 4.61,
+        "elevation_m": 690.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.41,
+          21.63
+        ]
+      },
+      "properties": {
+        "id": 8,
+        "name": "Kasia Block",
+        "mn_probability": 0.93,
+        "estimated_tonnage_mt": 45.0,
+        "confidence": 0.95,
+        "geology_type": "manganiferous",
+        "area_sq_km": 13.15,
+        "elevation_m": 540.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.37,
+          21.59
+        ]
+      },
+      "properties": {
+        "id": 9,
+        "name": "Katamati South",
+        "mn_probability": 0.85,
+        "estimated_tonnage_mt": 26.8,
+        "confidence": 0.89,
+        "geology_type": "gondite",
+        "area_sq_km": 9.3,
+        "elevation_m": 560.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.45,
+          21.68
+        ]
+      },
+      "properties": {
+        "id": 10,
+        "name": "Thakurani Top",
+        "mn_probability": 0.87,
+        "estimated_tonnage_mt": 34.0,
+        "confidence": 0.9,
+        "geology_type": "iron_formation",
+        "area_sq_km": 11.25,
+        "elevation_m": 720.0,
+        "rock_type": "sedimentary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.44,
+          21.51
+        ]
+      },
+      "properties": {
+        "id": 11,
+        "name": "Nuagaon West",
+        "mn_probability": 0.72,
+        "estimated_tonnage_mt": 15.6,
+        "confidence": 0.82,
+        "geology_type": "laterite",
+        "area_sq_km": 6.28,
+        "elevation_m": 510.0,
+        "rock_type": "sedimentary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.38,
+          21.72
+        ]
+      },
+      "properties": {
+        "id": 12,
+        "name": "Bolani Valley",
+        "mn_probability": 0.84,
+        "estimated_tonnage_mt": 28.5,
+        "confidence": 0.88,
+        "geology_type": "iron_formation",
+        "area_sq_km": 9.19,
+        "elevation_m": 630.0,
+        "rock_type": "sedimentary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5,
+          21.58
+        ]
+      },
+      "properties": {
+        "id": 13,
+        "name": "Banspani Pocket",
+        "mn_probability": 0.79,
+        "estimated_tonnage_mt": 19.3,
+        "confidence": 0.84,
+        "geology_type": "laterite",
+        "area_sq_km": 6.52,
+        "elevation_m": 480.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.31,
+          21.7
+        ]
+      },
+      "properties": {
+        "id": 14,
+        "name": "Guali Prospect",
+        "mn_probability": 0.74,
+        "estimated_tonnage_mt": 16.7,
+        "confidence": 0.81,
+        "geology_type": "khondalite",
+        "area_sq_km": 6.44,
+        "elevation_m": 590.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.48,
+          21.75
+        ]
+      },
+      "properties": {
+        "id": 15,
+        "name": "Deojhar Hills",
+        "mn_probability": 0.65,
+        "estimated_tonnage_mt": 11.2,
+        "confidence": 0.75,
+        "geology_type": "laterite",
+        "area_sq_km": 4.71,
+        "elevation_m": 670.0,
+        "rock_type": "igneous"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.48,
+          21.62
+        ]
+      },
+      "properties": {
+        "id": 16,
+        "name": "Tiringpahar Pit",
+        "mn_probability": 0.9,
+        "estimated_tonnage_mt": 36.5,
+        "confidence": 0.93,
+        "geology_type": "manganiferous",
+        "area_sq_km": 12.04,
+        "elevation_m": 530.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.49,
+          21.53
+        ]
+      },
+      "properties": {
+        "id": 17,
+        "name": "Unchabali Slope",
+        "mn_probability": 0.71,
+        "estimated_tonnage_mt": 14.8,
+        "confidence": 0.8,
+        "geology_type": "laterite",
+        "area_sq_km": 5.87,
+        "elevation_m": 505.0,
+        "rock_type": "sedimentary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.47,
+          21.66
+        ]
+      },
+      "properties": {
+        "id": 18,
+        "name": "Khandbandh Apex",
+        "mn_probability": 0.86,
+        "estimated_tonnage_mt": 27.2,
+        "confidence": 0.89,
+        "geology_type": "gondite",
+        "area_sq_km": 9.35,
+        "elevation_m": 605.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.58,
+          21.43
+        ]
+      },
+      "properties": {
+        "id": 19,
+        "name": "Palasapanga Low",
+        "mn_probability": 0.58,
+        "estimated_tonnage_mt": 8.4,
+        "confidence": 0.72,
+        "geology_type": "khondalite",
+        "area_sq_km": 3.9,
+        "elevation_m": 460.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.62,
+          21.38
+        ]
+      },
+      "properties": {
+        "id": 20,
+        "name": "Jhumpura Plain",
+        "mn_probability": 0.45,
+        "estimated_tonnage_mt": 5.2,
+        "confidence": 0.64,
+        "geology_type": "laterite",
+        "area_sq_km": 2.72,
+        "elevation_m": 430.0,
+        "rock_type": "sedimentary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.9,
+          23.75
+        ]
+      },
+      "properties": {
+        "id": 21,
+        "name": "Jharia Coal-Mn Seam",
+        "mn_probability": 0.89,
+        "estimated_tonnage_mt": 35.0,
+        "confidence": 0.92,
+        "geology_type": "manganiferous",
+        "area_sq_km": 10.83,
+        "elevation_m": 220.0,
+        "rock_type": "sedimentary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.78,
+          23.8
+        ]
+      },
+      "properties": {
+        "id": 22,
+        "name": "Hazaribagh West Block",
+        "mn_probability": 0.72,
+        "estimated_tonnage_mt": 18.5,
+        "confidence": 0.82,
+        "geology_type": "iron_formation",
+        "area_sq_km": 6.58,
+        "elevation_m": 380.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.98,
+          23.68
+        ]
+      },
+      "properties": {
+        "id": 23,
+        "name": "Giridih Ridge",
+        "mn_probability": 0.81,
+        "estimated_tonnage_mt": 24.0,
+        "confidence": 0.87,
+        "geology_type": "gondite",
+        "area_sq_km": 8.44,
+        "elevation_m": 290.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.7,
+          23.82
+        ]
+      },
+      "properties": {
+        "id": 24,
+        "name": "Singhbhum North Pit",
+        "mn_probability": 0.85,
+        "estimated_tonnage_mt": 28.5,
+        "confidence": 0.9,
+        "geology_type": "manganiferous",
+        "area_sq_km": 9.59,
+        "elevation_m": 340.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.02,
+          23.62
+        ]
+      },
+      "properties": {
+        "id": 25,
+        "name": "Tundi Prospect",
+        "mn_probability": 0.67,
+        "estimated_tonnage_mt": 12.0,
+        "confidence": 0.78,
+        "geology_type": "laterite",
+        "area_sq_km": 4.54,
+        "elevation_m": 260.0,
+        "rock_type": "sedimentary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.82,
+          23.72
+        ]
+      },
+      "properties": {
+        "id": 26,
+        "name": "Topchanchi Extension",
+        "mn_probability": 0.78,
+        "estimated_tonnage_mt": 21.5,
+        "confidence": 0.85,
+        "geology_type": "gondite",
+        "area_sq_km": 6.56,
+        "elevation_m": 310.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.75,
+          23.85
+        ]
+      },
+      "properties": {
+        "id": 27,
+        "name": "Bagodar Low-Grade",
+        "mn_probability": 0.55,
+        "estimated_tonnage_mt": 9.0,
+        "confidence": 0.7,
+        "geology_type": "khondalite",
+        "area_sq_km": 3.1,
+        "elevation_m": 360.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.88,
+          23.78
+        ]
+      },
+      "properties": {
+        "id": 28,
+        "name": "Chandrapura Block",
+        "mn_probability": 0.83,
+        "estimated_tonnage_mt": 26.0,
+        "confidence": 0.88,
+        "geology_type": "manganiferous",
+        "area_sq_km": 8.74,
+        "elevation_m": 250.0,
+        "rock_type": "sedimentary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.72,
+          23.65
+        ]
+      },
+      "properties": {
+        "id": 29,
+        "name": "Koderma South",
+        "mn_probability": 0.6,
+        "estimated_tonnage_mt": 10.5,
+        "confidence": 0.73,
+        "geology_type": "laterite",
+        "area_sq_km": 4.39,
+        "elevation_m": 390.0,
+        "rock_type": "igneous"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.68,
+          23.7
+        ]
+      },
+      "properties": {
+        "id": 30,
+        "name": "Itarhi Ridge",
+        "mn_probability": 0.7,
+        "estimated_tonnage_mt": 15.0,
+        "confidence": 0.8,
+        "geology_type": "iron_formation",
+        "area_sq_km": 5.89,
+        "elevation_m": 320.0,
+        "rock_type": "sedimentary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.56,
+          15.22
+        ]
+      },
+      "properties": {
+        "id": 31,
+        "name": "Sandur Manganese Quarry",
+        "mn_probability": 0.92,
+        "estimated_tonnage_mt": 38.0,
+        "confidence": 0.94,
+        "geology_type": "manganiferous",
+        "area_sq_km": 11.34,
+        "elevation_m": 480.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.48,
+          15.3
+        ]
+      },
+      "properties": {
+        "id": 32,
+        "name": "Bellary North Block",
+        "mn_probability": 0.85,
+        "estimated_tonnage_mt": 30.0,
+        "confidence": 0.9,
+        "geology_type": "gondite",
+        "area_sq_km": 9.5,
+        "elevation_m": 450.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.62,
+          15.18
+        ]
+      },
+      "properties": {
+        "id": 33,
+        "name": "Hospet Ridge",
+        "mn_probability": 0.79,
+        "estimated_tonnage_mt": 22.0,
+        "confidence": 0.86,
+        "geology_type": "iron_formation",
+        "area_sq_km": 7.6,
+        "elevation_m": 520.0,
+        "rock_type": "sedimentary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.52,
+          15.25
+        ]
+      },
+      "properties": {
+        "id": 34,
+        "name": "Donimalai Pit",
+        "mn_probability": 0.9,
+        "estimated_tonnage_mt": 35.5,
+        "confidence": 0.93,
+        "geology_type": "manganiferous",
+        "area_sq_km": 10.91,
+        "elevation_m": 500.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.68,
+          15.1
+        ]
+      },
+      "properties": {
+        "id": 35,
+        "name": "Anantapur Extension",
+        "mn_probability": 0.65,
+        "estimated_tonnage_mt": 11.0,
+        "confidence": 0.76,
+        "geology_type": "laterite",
+        "area_sq_km": 3.7,
+        "elevation_m": 560.0,
+        "rock_type": "sedimentary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.42,
+          15.35
+        ]
+      },
+      "properties": {
+        "id": 36,
+        "name": "Kudligi Sector",
+        "mn_probability": 0.73,
+        "estimated_tonnage_mt": 17.5,
+        "confidence": 0.82,
+        "geology_type": "gondite",
+        "area_sq_km": 5.64,
+        "elevation_m": 430.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.58,
+          15.08
+        ]
+      },
+      "properties": {
+        "id": 37,
+        "name": "Raichur Low-Grade",
+        "mn_probability": 0.52,
+        "estimated_tonnage_mt": 7.5,
+        "confidence": 0.68,
+        "geology_type": "laterite",
+        "area_sq_km": 3.37,
+        "elevation_m": 400.0,
+        "rock_type": "igneous"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6,
+          15.2
+        ]
+      },
+      "properties": {
+        "id": 38,
+        "name": "Sandur East Prospect",
+        "mn_probability": 0.82,
+        "estimated_tonnage_mt": 25.0,
+        "confidence": 0.88,
+        "geology_type": "manganiferous",
+        "area_sq_km": 8.95,
+        "elevation_m": 470.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5,
+          15.32
+        ]
+      },
+      "properties": {
+        "id": 39,
+        "name": "Hagaribommanahalli",
+        "mn_probability": 0.68,
+        "estimated_tonnage_mt": 13.0,
+        "confidence": 0.78,
+        "geology_type": "khondalite",
+        "area_sq_km": 5.39,
+        "elevation_m": 510.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.45,
+          15.38
+        ]
+      },
+      "properties": {
+        "id": 40,
+        "name": "Siruguppa Block",
+        "mn_probability": 0.58,
+        "estimated_tonnage_mt": 9.5,
+        "confidence": 0.72,
+        "geology_type": "iron_formation",
+        "area_sq_km": 4.3,
+        "elevation_m": 440.0,
+        "rock_type": "sedimentary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.62,
+          21.35
+        ]
+      },
+      "properties": {
+        "id": 41,
+        "name": "Balaghat Main Quarry",
+        "mn_probability": 0.93,
+        "estimated_tonnage_mt": 40.0,
+        "confidence": 0.95,
+        "geology_type": "manganiferous",
+        "area_sq_km": 12.97,
+        "elevation_m": 350.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.7,
+          21.3
+        ]
+      },
+      "properties": {
+        "id": 42,
+        "name": "Rajnandgaon East",
+        "mn_probability": 0.82,
+        "estimated_tonnage_mt": 25.0,
+        "confidence": 0.88,
+        "geology_type": "gondite",
+        "area_sq_km": 8.53,
+        "elevation_m": 310.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.52,
+          21.42
+        ]
+      },
+      "properties": {
+        "id": 43,
+        "name": "Chhindwara Ridge",
+        "mn_probability": 0.86,
+        "estimated_tonnage_mt": 29.0,
+        "confidence": 0.9,
+        "geology_type": "manganiferous",
+        "area_sq_km": 9.81,
+        "elevation_m": 380.0,
+        "rock_type": "sedimentary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.68,
+          21.48
+        ]
+      },
+      "properties": {
+        "id": 44,
+        "name": "Katangi Sector",
+        "mn_probability": 0.74,
+        "estimated_tonnage_mt": 18.0,
+        "confidence": 0.83,
+        "geology_type": "laterite",
+        "area_sq_km": 6.02,
+        "elevation_m": 290.0,
+        "rock_type": "sedimentary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.58,
+          21.25
+        ]
+      },
+      "properties": {
+        "id": 45,
+        "name": "Laheri Prospect",
+        "mn_probability": 0.77,
+        "estimated_tonnage_mt": 20.0,
+        "confidence": 0.84,
+        "geology_type": "gondite",
+        "area_sq_km": 6.82,
+        "elevation_m": 340.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.48,
+          21.38
+        ]
+      },
+      "properties": {
+        "id": 46,
+        "name": "Nagpur Border Block",
+        "mn_probability": 0.68,
+        "estimated_tonnage_mt": 14.0,
+        "confidence": 0.79,
+        "geology_type": "khondalite",
+        "area_sq_km": 5.52,
+        "elevation_m": 360.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.75,
+          21.2
+        ]
+      },
+      "properties": {
+        "id": 47,
+        "name": "Kawardha Low-Grade",
+        "mn_probability": 0.5,
+        "estimated_tonnage_mt": 7.0,
+        "confidence": 0.66,
+        "geology_type": "laterite",
+        "area_sq_km": 2.85,
+        "elevation_m": 280.0,
+        "rock_type": "igneous"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.65,
+          21.45
+        ]
+      },
+      "properties": {
+        "id": 48,
+        "name": "Bamra High-Grade",
+        "mn_probability": 0.88,
+        "estimated_tonnage_mt": 32.0,
+        "confidence": 0.91,
+        "geology_type": "manganiferous",
+        "area_sq_km": 10.49,
+        "elevation_m": 330.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.68,
+          24.62
+        ]
+      },
+      "properties": {
+        "id": 49,
+        "name": "Khetri Copper-Mn Zone",
+        "mn_probability": 0.87,
+        "estimated_tonnage_mt": 30.0,
+        "confidence": 0.9,
+        "geology_type": "manganiferous",
+        "area_sq_km": 10.14,
+        "elevation_m": 500.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.72,
+          24.55
+        ]
+      },
+      "properties": {
+        "id": 50,
+        "name": "Udaipur South Prospect",
+        "mn_probability": 0.8,
+        "estimated_tonnage_mt": 23.0,
+        "confidence": 0.86,
+        "geology_type": "gondite",
+        "area_sq_km": 8.14,
+        "elevation_m": 550.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.8,
+          24.48
+        ]
+      },
+      "properties": {
+        "id": 51,
+        "name": "Rajsamand Ridge",
+        "mn_probability": 0.75,
+        "estimated_tonnage_mt": 18.0,
+        "confidence": 0.83,
+        "geology_type": "iron_formation",
+        "area_sq_km": 5.84,
+        "elevation_m": 580.0,
+        "rock_type": "sedimentary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.58,
+          24.7
+        ]
+      },
+      "properties": {
+        "id": 52,
+        "name": "Bhilwara Block",
+        "mn_probability": 0.71,
+        "estimated_tonnage_mt": 15.0,
+        "confidence": 0.8,
+        "geology_type": "khondalite",
+        "area_sq_km": 5.32,
+        "elevation_m": 430.0,
+        "rock_type": "metamorphic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.62,
+          24.52
+        ]
+      },
+      "properties": {
+        "id": 53,
+        "name": "Chittorgarh Low-Grade",
+        "mn_probability": 0.55,
+        "estimated_tonnage_mt": 8.5,
+        "confidence": 0.7,
+        "geology_type": "laterite",
+        "area_sq_km": 3.15,
+        "elevation_m": 470.0,
+        "rock_type": "sedimentary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.52,
+          24.75
+        ]
+      },
+      "properties": {
+        "id": 54,
+        "name": "Jhunjhunu Prospect",
+        "mn_probability": 0.62,
+        "estimated_tonnage_mt": 11.0,
+        "confidence": 0.74,
+        "geology_type": "gondite",
+        "area_sq_km": 4.89,
+        "elevation_m": 420.0,
+        "rock_type": "igneous"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.75,
+          24.45
+        ]
+      },
+      "properties": {
+        "id": 55,
+        "name": "Nagaur Extension",
+        "mn_probability": 0.68,
+        "estimated_tonnage_mt": 13.5,
+        "confidence": 0.78,
+        "geology_type": "manganiferous",
+        "area_sq_km": 5.7,
+        "elevation_m": 510.0,
+        "rock_type": "metamorphic"
+      }
+    }
+  ]
+}

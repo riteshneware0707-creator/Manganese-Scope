@@ -1,0 +1,56 @@
+id,name,latitude,longitude,mn_probability,estimated_tonnage_mt,confidence,geology_type,area_sq_km,elevation_m,rock_type,discovery_date
+1,Joda East,21.61,85.43,0.94,42.5,0.96,manganiferous,12.72,580.0,metamorphic,2012-01-01
+2,Barbil Central,21.65,85.39,0.91,38.0,0.94,gondite,12.48,520.0,metamorphic,2013-04-08
+3,Koira North,21.54,85.32,0.88,29.5,0.91,manganiferous,10.13,610.0,sedimentary,2014-07-15
+4,Gurundia Ridge,21.48,85.35,0.76,18.2,0.85,laterite,6.54,640.0,sedimentary,2015-10-22
+5,Bamebari Main,21.57,85.46,0.89,31.4,0.92,gondite,10.61,550.0,metamorphic,2016-01-02
+6,Jajang Extension,21.67,85.42,0.82,22.0,0.88,iron_formation,7.81,490.0,sedimentary,2017-04-09
+7,Romapahari Sector,21.45,85.52,0.68,12.5,0.79,khondalite,4.61,690.0,metamorphic,2018-07-16
+8,Kasia Block,21.63,85.41,0.93,45.0,0.95,manganiferous,13.15,540.0,metamorphic,2019-10-23
+9,Katamati South,21.59,85.37,0.85,26.8,0.89,gondite,9.3,560.0,metamorphic,2020-01-03
+10,Thakurani Top,21.68,85.45,0.87,34.0,0.9,iron_formation,11.25,720.0,sedimentary,2021-04-10
+11,Nuagaon West,21.51,85.44,0.72,15.6,0.82,laterite,6.28,510.0,sedimentary,2022-07-17
+12,Bolani Valley,21.72,85.38,0.84,28.5,0.88,iron_formation,9.19,630.0,sedimentary,2012-10-24
+13,Banspani Pocket,21.58,85.5,0.79,19.3,0.84,laterite,6.52,480.0,metamorphic,2013-01-04
+14,Guali Prospect,21.7,85.31,0.74,16.7,0.81,khondalite,6.44,590.0,metamorphic,2014-04-11
+15,Deojhar Hills,21.75,85.48,0.65,11.2,0.75,laterite,4.71,670.0,igneous,2015-07-18
+16,Tiringpahar Pit,21.62,85.48,0.9,36.5,0.93,manganiferous,12.04,530.0,metamorphic,2016-10-25
+17,Unchabali Slope,21.53,85.49,0.71,14.8,0.8,laterite,5.87,505.0,sedimentary,2017-01-05
+18,Khandbandh Apex,21.66,85.47,0.86,27.2,0.89,gondite,9.35,605.0,metamorphic,2018-04-12
+19,Palasapanga Low,21.43,85.58,0.58,8.4,0.72,khondalite,3.9,460.0,metamorphic,2019-07-19
+20,Jhumpura Plain,21.38,85.62,0.45,5.2,0.64,laterite,2.72,430.0,sedimentary,2020-10-26
+21,Jharia Coal-Mn Seam,23.75,85.9,0.89,35.0,0.92,manganiferous,10.83,220.0,sedimentary,2021-01-06
+22,Hazaribagh West Block,23.8,85.78,0.72,18.5,0.82,iron_formation,6.58,380.0,metamorphic,2022-04-13
+23,Giridih Ridge,23.68,85.98,0.81,24.0,0.87,gondite,8.44,290.0,metamorphic,2012-07-20
+24,Singhbhum North Pit,23.82,85.7,0.85,28.5,0.9,manganiferous,9.59,340.0,metamorphic,2013-10-27
+25,Tundi Prospect,23.62,86.02,0.67,12.0,0.78,laterite,4.54,260.0,sedimentary,2014-01-07
+26,Topchanchi Extension,23.72,85.82,0.78,21.5,0.85,gondite,6.56,310.0,metamorphic,2015-04-14
+27,Bagodar Low-Grade,23.85,85.75,0.55,9.0,0.7,khondalite,3.1,360.0,metamorphic,2016-07-21
+28,Chandrapura Block,23.78,85.88,0.83,26.0,0.88,manganiferous,8.74,250.0,sedimentary,2017-10-01
+29,Koderma South,23.65,85.72,0.6,10.5,0.73,laterite,4.39,390.0,igneous,2018-01-08
+30,Itarhi Ridge,23.7,85.68,0.7,15.0,0.8,iron_formation,5.89,320.0,sedimentary,2019-04-15
+31,Sandur Manganese Quarry,15.22,76.56,0.92,38.0,0.94,manganiferous,11.34,480.0,metamorphic,2020-07-22
+32,Bellary North Block,15.3,76.48,0.85,30.0,0.9,gondite,9.5,450.0,metamorphic,2021-10-02
+33,Hospet Ridge,15.18,76.62,0.79,22.0,0.86,iron_formation,7.6,520.0,sedimentary,2022-01-09
+34,Donimalai Pit,15.25,76.52,0.9,35.5,0.93,manganiferous,10.91,500.0,metamorphic,2012-04-16
+35,Anantapur Extension,15.1,76.68,0.65,11.0,0.76,laterite,3.7,560.0,sedimentary,2013-07-23
+36,Kudligi Sector,15.35,76.42,0.73,17.5,0.82,gondite,5.64,430.0,metamorphic,2014-10-03
+37,Raichur Low-Grade,15.08,76.58,0.52,7.5,0.68,laterite,3.37,400.0,igneous,2015-01-10
+38,Sandur East Prospect,15.2,76.6,0.82,25.0,0.88,manganiferous,8.95,470.0,metamorphic,2016-04-17
+39,Hagaribommanahalli,15.32,76.5,0.68,13.0,0.78,khondalite,5.39,510.0,metamorphic,2017-07-24
+40,Siruguppa Block,15.38,76.45,0.58,9.5,0.72,iron_formation,4.3,440.0,sedimentary,2018-10-04
+41,Balaghat Main Quarry,21.35,81.62,0.93,40.0,0.95,manganiferous,12.97,350.0,metamorphic,2019-01-11
+42,Rajnandgaon East,21.3,81.7,0.82,25.0,0.88,gondite,8.53,310.0,metamorphic,2020-04-18
+43,Chhindwara Ridge,21.42,81.52,0.86,29.0,0.9,manganiferous,9.81,380.0,sedimentary,2021-07-25
+44,Katangi Sector,21.48,81.68,0.74,18.0,0.83,laterite,6.02,290.0,sedimentary,2022-10-05
+45,Laheri Prospect,21.25,81.58,0.77,20.0,0.84,gondite,6.82,340.0,metamorphic,2012-01-12
+46,Nagpur Border Block,21.38,81.48,0.68,14.0,0.79,khondalite,5.52,360.0,metamorphic,2013-04-19
+47,Kawardha Low-Grade,21.2,81.75,0.5,7.0,0.66,laterite,2.85,280.0,igneous,2014-07-26
+48,Bamra High-Grade,21.45,81.65,0.88,32.0,0.91,manganiferous,10.49,330.0,metamorphic,2015-10-06
+49,Khetri Copper-Mn Zone,24.62,73.68,0.87,30.0,0.9,manganiferous,10.14,500.0,metamorphic,2016-01-13
+50,Udaipur South Prospect,24.55,73.72,0.8,23.0,0.86,gondite,8.14,550.0,metamorphic,2017-04-20
+51,Rajsamand Ridge,24.48,73.8,0.75,18.0,0.83,iron_formation,5.84,580.0,sedimentary,2018-07-27
+52,Bhilwara Block,24.7,73.58,0.71,15.0,0.8,khondalite,5.32,430.0,metamorphic,2019-10-07
+53,Chittorgarh Low-Grade,24.52,73.62,0.55,8.5,0.7,laterite,3.15,470.0,sedimentary,2020-01-14
+54,Jhunjhunu Prospect,24.75,73.52,0.62,11.0,0.74,gondite,4.89,420.0,igneous,2021-04-21
+55,Nagaur Extension,24.45,73.75,0.68,13.5,0.78,manganiferous,5.7,510.0,metamorphic,2022-07-01

@@ -1,0 +1,12 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+sqlmodel>=0.0.22
+pydantic-settings>=2.5
+xgboost>=2.1
+scikit-learn>=1.5
+prophet>=1.1
+pandas>=2.2
+numpy>=1.26
+joblib>=1.4
+websockets>=12.0
+httpx>=0.28.0
